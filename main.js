@@ -133,8 +133,34 @@ async function initializeContent() {
       const a = document.createElement('a');
       a.href = link.url;
       a.className = 'link-button';
-      a.textContent = link.title;
-      a.ariaLabel = `Visit ${link.title}`;
+      a.ariaLabel = link.description
+        ? `Visit ${link.title}: ${link.description}`
+        : `Visit ${link.title}`;
+
+      // Optional icon: path to an image
+      if (link.icon) {
+        const img = document.createElement('img');
+        img.className = 'link-icon';
+        img.src = link.icon;
+        img.alt = '';
+        a.appendChild(img);
+      }
+
+      const text = document.createElement('span');
+      text.className = 'link-text';
+      const title = document.createElement('span');
+      title.className = 'link-title';
+      title.textContent = link.title;
+      text.appendChild(title);
+      if (link.description) {
+        const desc = document.createElement('span');
+        desc.className = 'link-description';
+        desc.textContent = link.description;
+        text.appendChild(desc);
+      }
+      a.appendChild(text);
+
+      if (link.icon || link.description) a.classList.add('link-button--rich');
       linksGrid.appendChild(a);
     });
 

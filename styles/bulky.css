@@ -90,7 +90,7 @@ h2 {
 
 .links-grid {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 1.5rem;
   justify-content: center;
 }

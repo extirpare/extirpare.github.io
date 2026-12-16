@@ -33,7 +33,13 @@ Perfect for product owners, devs, and anyone in tech who wants a home base that 
        "email": "you@example.com"
      },
      "links": [
-       { "title": "My Plugin", "url": "https://wordpress.org/plugins/awesome/" }
+       { "title": "My Plugin", "url": "https://wordpress.org/plugins/awesome/" },
+       {
+         "title": "My Game",
+         "url": "https://example.com",
+         "description": "Optional line of text under the title",
+         "icon": "icons/my-game.png"
+       }
      ],
      "blog": {
        "rssFeed": "https://yourblog.com/feed/",
@@ -45,6 +51,7 @@ Perfect for product owners, devs, and anyone in tech who wants a home base that 
      }
    }
    ```
+   `description` and `icon` are optional on each link. `icon` is a path to an image, e.g. a .png in the `icons/` folder.
 3. **Enable GitHub Pages**  
    *Go to* **Settings → Pages → Source**, choose **main branch**, and save.  
    Your new site will be live at `https://<username>.github.io/`.

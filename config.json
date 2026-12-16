@@ -19,7 +19,15 @@
   "links": [
     {
       "title": "Wintermoor Tactics Club",
-      "url": "http://wintermoortc.com"
+      "url": "https://store.steampowered.com/app/917840/Wintermoor_Tactics_Club/",
+      "description": "I founded a studio to ship this game. Released 2020 on PC, PS4, XB1, and Switch, in 5 languages with an 80 Metacritic.",
+      "icon": "icons/wintermoor.png"
+    },
+    {
+      "title": "Resumé",
+      "url": "Resume.pdf",
+      "description": "My work history. Please note: I am currently happily employed and not particularly looking.",
+      "icon": "icons/resume.png"
     }
   ],
   "theme": "bright",
